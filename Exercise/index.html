@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helping Hands</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav>
+      <strong>Helping Hands</strong>
+
+      <button id="menuBtn" type="button"
+        aria-expanded="false" aria-controls="menu">
+        Menu
+      </button>
+
+      <div id="menu">
+        <a href="#help">What we do</a>
+        <a href="#causes">Causes</a>
+        <a href="#story">Our story</a>
+      </div>
+    </nav>
+
+    <h1>Small acts, real change</h1>
+    <p>
+      Join us in bringing food, learning and care
+      to families who need it.
+    </p>
+    <a class="btn" href="#causes">Donate now</a>
+  </header>
+
+  <main>
+    <section id="help" class="grid panel">
+      <div>
+        <h3>🍲 Food</h3>
+        <p>Healthy meals for children.</p>
+      </div>
+
+      <div>
+        <h3>📚 Education</h3>
+        <p>Books and school supplies.</p>
+      </div>
+
+      <div>
+        <h3>🩺 Medical</h3>
+        <p>Basic check-ups and medicine.</p>
+      </div>
+    </section>
+
+    <section id="causes">
+      <h2>Featured Causes</h2>
+
+      <div class="grid">
+        <article>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800"
+            class="photo" alt="Children learning in school" loading="lazy">
+          <h3>School Kits</h3>
+          <p>Help a child start the school year ready.</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=800"
+            class="photo" alt="Clean drinking water" loading="lazy">
+          <h3>Clean Water</h3>
+          <p>Bring safe water closer to homes.</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=800"
+            class="photo" alt="Community volunteers" loading="lazy">
+          <h3>Community Meals</h3>
+          <p>Share warm food every weekend.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="story" class="story">
+      <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=900"
+        class="photo" alt="Volunteers working together" loading="lazy">
+
+      <div>
+        <h2>How You're Changing Lives</h2>
+        <p>
+          Every gift of time or money helps a family.
+          Together, we can make our community better.
+          Small acts of kindness can create a big
+          difference in people's lives.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Helping Hands
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
